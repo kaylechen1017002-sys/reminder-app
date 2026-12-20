@@ -1,1 +1,1 @@
-{"versionCode":18,"versionName":"2.2","notes":"按鈕樣式統一為類別篩選風格；篩選列新增今日/全部切換。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"33d14cefebcc8b4b1657c6128f4c2ee04ec91d5b1e0d44b1d75e547a97210f70"}
+{"versionCode":19,"versionName":"2.3","notes":"功能選項移到底部圖示列：類別管理、新增、設定；修掉類別管理按鈕壓到篩選列。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"163061fbc9b9e8e69b4c80c74db0977aea7c898e597d6c1d0627b75fa724f15c"}
