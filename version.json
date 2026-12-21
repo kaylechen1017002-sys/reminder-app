@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"2.3.1","notes":"下次通知在睡眠區間內的卡片加上虛線冰藍凍結外框。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"6bce5bfacaac752a90c700a5d4ffe5fa749c8fec79034636b6f35fa4cd4cf249"}
+{"versionCode":21,"versionName":"2.3.2","notes":"間隔重複的卡片時間改顯示推算後的下一次時間。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"a2c8665390f256091bf63f702d95d3490698a9b97835f1621083cd66f6361594"}
