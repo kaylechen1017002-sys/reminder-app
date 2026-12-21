@@ -1,1 +1,1 @@
-{"versionCode":21,"versionName":"2.3.2","notes":"間隔重複的卡片時間改顯示推算後的下一次時間。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"a2c8665390f256091bf63f702d95d3490698a9b97835f1621083cd66f6361594"}
+{"versionCode":22,"versionName":"2.4","notes":"新增活動儀表板與截止前通知；每次開啟 App 都檢查更新。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"c517f28c1f2a62550a763c3945fadb4e76d0d53e8de2865614303728a384b8bc"}
