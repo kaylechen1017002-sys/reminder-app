@@ -1,1 +1,1 @@
-{"versionCode":27,"versionName":"2.6","notes":"類別管理與設定改為頁面切換；設定齒輪換經典款。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"618052f0a9db8e9ddf08c801a0a9411ec0ebbb15d826f31134890d554ec8d3ad"}
+{"versionCode":28,"versionName":"2.7","notes":"移除排序設定；活動長按展開類別篩選；空類別不顯示；類別可拖曳排序。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"b82f6de7b907a4eaf58b3f77fb867afd93717162f5accb47edab86fd1904005c"}
