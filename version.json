@@ -1,1 +1,1 @@
-{"versionCode":28,"versionName":"2.7","notes":"移除排序設定；活動長按展開類別篩選；空類別不顯示；類別可拖曳排序。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"b82f6de7b907a4eaf58b3f77fb867afd93717162f5accb47edab86fd1904005c"}
+{"versionCode":29,"versionName":"2.8","notes":"提醒卡片只顯示接下來的時間與星期，加倒數進度條。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"4cfc6f67f7c286e0fa2078b240f0d2a081e89a4023b9beb0ff6968e71caf194a"}
