@@ -1,1 +1,1 @@
-{"versionCode":29,"versionName":"2.8","notes":"提醒卡片只顯示接下來的時間與星期，加倒數進度條。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"4cfc6f67f7c286e0fa2078b240f0d2a081e89a4023b9beb0ff6968e71caf194a"}
+{"versionCode":30,"versionName":"2.9","notes":"進度條改最後24小時計算；表單分類照排序；星期選項文字修正。","apkBase64Url":"https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64","sha256":"eb6ff05c028c84431ca64122530a9d9097c660f5f295c61fb02326211f6bab59"}
