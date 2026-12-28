@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下載提醒項目</title>
+<style>body{font-family:system-ui,sans-serif;background:#424242;color:#f5f5f5;text-align:center;padding:48px 20px}button{background:#f5f5f5;color:#212121;border:none;border-radius:999px;padding:14px 32px;font-size:17px;font-weight:800}p{color:#d0d0d0;line-height:1.7}</style></head>
+<body><div style="font-size:64px">⏰</div><h1>提醒項目</h1>
+<p>點下方按鈕下載最新版 APK。<br>安裝時需允許瀏覽器「安裝未知應用程式」。</p>
+<button id="b">下載 APK</button><p id="s"></p>
+<script>
+document.getElementById('b').onclick=async()=>{
+ const s=document.getElementById('s');s.textContent='下載中…';
+ try{
+  const t=await (await fetch('https://raw.githubusercontent.com/kaylechen1017002-sys/reminder-app/main/Reminder.apk.b64')).text();
+  const bin=atob(t.replace(/\s/g,''));const bytes=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  const url=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
+  const a=document.createElement('a');a.href=url;a.download='Reminder.apk';a.click();
+  s.textContent='下載完成，點開檔案安裝。';
+ }catch(e){s.textContent='下載失敗，請檢查網路後重試。';}
+};
+</script></body></html>
